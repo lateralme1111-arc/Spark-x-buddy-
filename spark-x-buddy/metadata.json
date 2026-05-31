@@ -1,0 +1,6 @@
+{
+  "name": "Spark X Buddy",
+  "description": "Futuristic AI Academy for Class 6–12, Parents, and Schools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
